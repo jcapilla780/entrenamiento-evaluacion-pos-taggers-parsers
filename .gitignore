@@ -1,0 +1,8 @@
+datasets/
+models/
+*.pt
+*.udpipe
+*_checkpoint.pt
+# Python
+__pycache__/
+*.pyc

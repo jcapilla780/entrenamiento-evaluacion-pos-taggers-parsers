@@ -1,0 +1,26 @@
+[
+  {
+    "exercise": "1b",
+    "model_family": "Neural",
+    "tagger": "PyTorch BiLSTM",
+    "language": "english",
+    "train_file": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\datasets\\universal_dependencies\\english\\train.conllu",
+    "dev_file": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\datasets\\universal_dependencies\\english\\dev.conllu",
+    "test_file": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\datasets\\universal_dependencies\\english\\test.conllu",
+    "train_sentences": 12544,
+    "dev_sentences": 2001,
+    "test_sentences": 2077,
+    "train_tokens": 204578,
+    "dev_tokens": 25148,
+    "test_tokens": 25094,
+    "vocab_size": 16656,
+    "tagset_size": 18,
+    "best_dev_accuracy": 0.8629712104342293,
+    "test_accuracy": 0.8629951382800669,
+    "correct": 21656,
+    "total": 25094,
+    "train_time_seconds": 22.14786019991152,
+    "model_path": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\models\\pos\\bilstm\\bilstm_english.pt",
+    "raw_text_tagged": true
+  }
+]
