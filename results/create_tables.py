@@ -102,8 +102,8 @@ def main():
     # =========================
     # Ejercicio 1.b
     # =========================
-    hmm = load_json("exercise_1b_hmm_results.json")
-    bilstm = load_json("exercise_1b_bilstm_results_all.json")
+    hmm = load_json("ex_1b_hmm.json")
+    bilstm = load_json("ex_1b_bilstm.json")
 
     by_lang = {}
 
@@ -143,8 +143,8 @@ def main():
     # =========================
     # Ejercicio 3
     # =========================
-    udpipe = load_json("exercise_3_udpipe_results_all.json")
-    stanza = load_json("exercise_3_stanza_results_all.json")
+    udpipe = load_json("ex_3_udpipe.json")
+    stanza = load_json("ex_3_stanza.json")
 
     headers_3 = ["Idioma", "Parser", "UAS", "LAS", "Tiempo entrenamiento", "Tiempo predicción"]
     rows_3 = []
@@ -176,7 +176,7 @@ def main():
     # =========================
     # Ejercicio 4
     # =========================
-    bilingual = load_json("exercise_4_bilingual_udpipe_english_spanish_results.json")
+    bilingual = load_json("ex_4_bilingual.json")
 
     headers_4 = [
         "Idioma",

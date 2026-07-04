@@ -25,8 +25,8 @@ def save_current(name):
 
 
 def figure_1_pos_accuracy():
-    hmm = load_json("exercise_1b_hmm_results.json")
-    bilstm = load_json("exercise_1b_bilstm_results_all.json")
+    hmm = load_json("ex_1b_hmm.json")
+    bilstm = load_json("ex_1b_bilstm.json")
 
     hmm_by_lang = {r["language"]: r.get("accuracy", r.get("test_accuracy")) for r in hmm}
     bilstm_by_lang = {r["language"]: r.get("test_accuracy", r.get("accuracy")) for r in bilstm}
@@ -45,12 +45,12 @@ def figure_1_pos_accuracy():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_1b_accuracy_hmm_vs_bilstm.png")
+    save_current("ex_1b_accuracy.png")
 
 
 def figure_2_pos_training_time():
-    hmm = load_json("exercise_1b_hmm_results.json")
-    bilstm = load_json("exercise_1b_bilstm_results_all.json")
+    hmm = load_json("ex_1b_hmm.json")
+    bilstm = load_json("ex_1b_bilstm.json")
 
     hmm_by_lang = {r["language"]: r.get("train_time_seconds", r.get("training_time_seconds", 0)) for r in hmm}
     bilstm_by_lang = {r["language"]: r.get("train_time_seconds", r.get("training_time_seconds", 0)) for r in bilstm}
@@ -69,12 +69,12 @@ def figure_2_pos_training_time():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_1b_training_time_hmm_vs_bilstm.png")
+    save_current("ex_1b_train_time.png")
 
 
 def figure_3_dependency_las():
-    udpipe = load_json("exercise_3_udpipe_results_all.json")
-    stanza = load_json("exercise_3_stanza_results_all.json")
+    udpipe = load_json("ex_3_udpipe.json")
+    stanza = load_json("ex_3_stanza.json")
 
     ud_by_lang = {r["language"]: r["las"] for r in udpipe}
     st_by_lang = {r["language"]: r["las"] for r in stanza}
@@ -93,12 +93,12 @@ def figure_3_dependency_las():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_3_las_udpipe_vs_stanza.png")
+    save_current("ex_3_las.png")
 
 
 def figure_4_dependency_uas():
-    udpipe = load_json("exercise_3_udpipe_results_all.json")
-    stanza = load_json("exercise_3_stanza_results_all.json")
+    udpipe = load_json("ex_3_udpipe.json")
+    stanza = load_json("ex_3_stanza.json")
 
     ud_by_lang = {r["language"]: r["uas"] for r in udpipe}
     st_by_lang = {r["language"]: r["uas"] for r in stanza}
@@ -117,12 +117,12 @@ def figure_4_dependency_uas():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_3_uas_udpipe_vs_stanza.png")
+    save_current("ex_3_uas.png")
 
 
 def figure_5_dependency_training_time():
-    udpipe = load_json("exercise_3_udpipe_results_all.json")
-    stanza = load_json("exercise_3_stanza_results_all.json")
+    udpipe = load_json("ex_3_udpipe.json")
+    stanza = load_json("ex_3_stanza.json")
 
     ud_by_lang = {r["language"]: r["train_time_seconds"] / 3600 for r in udpipe}
     st_by_lang = {r["language"]: r["train_time_seconds"] / 3600 for r in stanza}
@@ -141,11 +141,11 @@ def figure_5_dependency_training_time():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_3_training_time_udpipe_vs_stanza.png")
+    save_current("ex_3_train_time.png")
 
 
 def figure_6_bilingual_delta():
-    bilingual = load_json("exercise_4_bilingual_udpipe_english_spanish_results.json")
+    bilingual = load_json("ex_4_bilingual.json")
 
     languages = [r["evaluated_language"] for r in bilingual]
     delta_uas = [pct(r["delta_uas"]) for r in bilingual]
@@ -165,11 +165,11 @@ def figure_6_bilingual_delta():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_4_bilingual_delta.png")
+    save_current("ex_4_bilingual_delta.png")
 
 
 def figure_7_bilingual_comparison():
-    bilingual = load_json("exercise_4_bilingual_udpipe_english_spanish_results.json")
+    bilingual = load_json("ex_4_bilingual.json")
 
     languages = [r["evaluated_language"] for r in bilingual]
     mono_las = [pct(r["monolingual_las"]) for r in bilingual]
@@ -188,7 +188,7 @@ def figure_7_bilingual_comparison():
     plt.legend()
     plt.grid(axis="y", alpha=0.3)
 
-    save_current("exercise_4_las_mono_vs_bilingual.png")
+    save_current("ex_4_las.png")
 
 
 def main():
