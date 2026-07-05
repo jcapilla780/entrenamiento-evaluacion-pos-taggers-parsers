@@ -1,6 +1,6 @@
 [
   {
-    "exercise": "3",
+   "exercise": "3",
     "parser": "Stanza Dependency Parser",
     "language": "english",
     "train_file": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\datasets\\universal_dependencies\\english\\train.conllu",
@@ -8,13 +8,13 @@
     "test_file": "C:\\Users\\capil\\Desktop\\MUIIA\\Curso_1\\Métodos empíricos de procesamiento del lenguaje natural\\Trabajo\\PNL_Práctica\\datasets\\universal_dependencies\\english\\test.conllu",
     "model_path": "ejercicio_3\\parser_2_stanza\\models\\english.pt",
     "prediction_path": "ejercicio_3\\parser_2_stanza\\predictions\\english_pred.conllu",
-    "train_time_seconds": 0.0,
-    "prediction_time_seconds": 24.680769599974155,
+    "train_time_seconds": 8047.773117000004,
+    "prediction_time_seconds": 26.01312220003456,
     "tokens": 25094,
-    "uas": 0.8775802980792221,
-    "las": 0.8566191121383597,
-    "uas_correct": 22022,
-    "las_correct": 21496
+    "uas": 0.8631545389336096,
+    "las": 0.8382083366541803,
+    "uas_correct": 21660,
+    "las_correct": 21034
   },
   {
     "exercise": "3",

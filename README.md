@@ -24,6 +24,8 @@ ejercicio_3/
 ejercicio_4/
 results/
 tools/
+memoria.pdf
+requirements.txt
 ```
 
 ## Tecnologías utilizadas

@@ -1,0 +1,26 @@
+[
+  {
+    "language": "inglés",
+    "model": "en_core_web_sm",
+    "input_words": 10731,
+    "output_tokens": 12486,
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    ],
+    "num_source_urls": 1,
+    "unique_upos_tags": 17,
+    "unique_xpos_tags": 44
+  },
+  {
+    "language": "español",
+    "model": "es_core_news_sm",
+    "input_words": 10517,
+    "output_tokens": 11560,
+    "source_urls": [
+      "https://es.wikipedia.org/wiki/Inteligencia_artificial"
+    ],
+    "num_source_urls": 1,
+    "unique_upos_tags": 16,
+    "unique_xpos_tags": 16
+  }
+]
